@@ -21,7 +21,6 @@ vendor/
 
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 *~
@@ -35,3 +34,5 @@ temp/
 
 # Compiled example binaries: `go build ./examples/NN-foo/` drops one at repo root
 /[0-9][0-9]-*
+config.bat
+node_modules
